@@ -1,0 +1,56 @@
+/* Định dạng chung cho toàn bộ trang */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Container chứa các thẻ */
+.container {
+    background-color: antiquewhite;
+    display: flex;
+    flex-direction: row;
+    gap: 20px; /* Khoảng cách giữa các thẻ */
+    padding: 20px;
+    flex-wrap: wrap; /* Tự động xuống dòng trên màn hình nhỏ */
+    justify-content: center;
+}
+
+/* Định dạng từng thẻ món ăn */
+.food-card {
+    width: 200px; /* Độ rộng của mỗi thẻ */
+    text-align: center;
+}
+
+/* Bao quanh hình ảnh để quản lý kích thước và bo góc */
+.image-wrapper {
+    width: 100%;
+    height: 140px; /* Chiều cao cố định cho hình ảnh */
+    border-radius: 15px; /* Bo tròn góc hình ảnh giống trong hình */
+    margin-bottom: 15px;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Đảm bảo ảnh không bị méo khi co giãn */
+    transition: transform 0.3s ease;
+}
+
+/* Hiệu ứng khi di chuột vào ảnh (tùy chọn thêm cho đẹp) */
+.food-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Định dạng tiêu đề chữ bên dưới */
+.food-card h3 {
+    font-size: 16px;
+    color: #333;
+    margin: 0;
+    line-height: 1.4;
+    font-weight: bold;
+}
